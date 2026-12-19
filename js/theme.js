@@ -1,0 +1,1 @@
+try{var t=localStorage.getItem('bm-theme');if(!t&&matchMedia('(prefers-color-scheme:dark)').matches)t='dark';if(t)document.documentElement.dataset.theme=t;if(sessionStorage.getItem('bm-splash'))document.documentElement.classList.add('no-splash')}catch(e){}

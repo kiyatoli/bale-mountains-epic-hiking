@@ -1,0 +1,1555 @@
+{
+    "text": {
+        "site.name": "Bale Mountains Epic Hiking",
+        "site.tagline": "Explore · Trek · Discover Ethiopia",
+        "site.whatsapp": "251922056477",
+        "site.phone": "+251 922 056 477",
+        "site.email": "aliyiabduku77@gmail.com",
+        "site.email2": "info@balemountainsepichiking.com",
+        "site.address": "Dinsho, Bale Mountains National Park, Oromia, Ethiopia",
+        "site.facebook": "",
+        "site.instagram": "",
+        "site.tiktok": "",
+        "site.youtube": "",
+        "home.eyebrow": "Bale Mountains National Park · Ethiopia",
+        "home.title": "Where Africa’s highland soul comes alive.",
+        "home.sub": "Sunrise on the Sanetti Plateau. The silence. The wolves appearing like ghosts in the mist. That’s the moment you’ll never forget, and we’ll make sure you’re there to see it.",
+        "home.stat1n": "4,377",
+        "home.stat1l": "Meters at Tulu Dimtu",
+        "home.stat2n": "10+",
+        "home.stat2l": "Years guiding in Bale",
+        "home.stat3n": "200+",
+        "home.stat3l": "Bird species",
+        "home.stat4n": "2023",
+        "home.stat4l": "UNESCO World Heritage",
+        "home.intro_title": "Ethiopia’s most breathtaking highland adventure",
+        "home.intro_body": "Bale Mountains Epic Hiking is your gateway to Ethiopia’s most breathtaking highland adventure, in the heart of Bale Mountains National Park.",
+        "home.packages_title": "Choose Your Expedition",
+        "home.dest_title": "The Landscapes of Bale",
+        "home.wild_title": "Wildlife You Won’t Find Anywhere Else",
+        "home.wild_body": "Ethiopia is home to species found nowhere else on Earth. In Bale, the Sanetti plateau is the global stronghold of the Ethiopian wolf, and in the early hours you can watch wolves patrol their territories from a remarkably close distance.",
+        "home.reviews_title": "Words from our trekkers",
+        "home.cta_title": "Ready for the highlands?",
+        "home.cta_body": "Tell us when you want to come, how long you have, and what matters most to you. We design experiences that resonate with your interests.",
+        "about.title": "Your gateway to Ethiopia’s highlands",
+        "about.intro": "We transform ordinary trips into extraordinary journeys across one of Africa’s most spectacular landscapes.",
+        "about.body1": "Bale Mountains Epic Hiking is your gateway to Ethiopia’s most breathtaking highland adventure, in the heart of Bale Mountains National Park. At Bale Mountains Epic Hiking, we transform ordinary trips into extraordinary journeys across one of Africa’s most spectacular landscapes.",
+        "about.body2": "What sets us apart? We don’t offer cookie-cutter tours. Every expedition is crafted around your passions, whether that’s tracking the elusive Ethiopian Wolf across the Sanetti Plateau at dawn, riding horseback through ancient forests, or sharing coffee with local communities. Our multilingual guides and professional team, led by Aliyi Abduku, the founder, bring deep local knowledge and genuine enthusiasm to every adventure.",
+        "about.quote": "Sunrise on the Sanetti Plateau. The silence. The wolves appearing like ghosts in the mist. That’s the moment you’ll never forget, and we’ll make sure you’re there to see it.",
+        "about.why_title": "Why visit Ethiopia?",
+        "about.why_body": "Ethiopia isn’t just another destination. It’s where humanity began, and you can still feel it in the air. It is one of the few African nations that was never colonized, home to ancient kingdoms that predate Rome, and the birthplace of coffee. From the rock-hewn churches of Lalibela, often called the “Eighth Wonder of the World”, to the otherworldly landscapes of the Danakil Depression, one of the hottest places on Earth, Ethiopia defies expectations at every turn.",
+        "founder.eyebrow": "The Guide Behind Every Journey",
+        "founder.name": "Aliyi Abduku",
+        "founder.role": "Founder, Bale Mountains Epic Hiking",
+        "founder.body1": "My name is Aliyi Abduku and I am the founder of Bale Mountains Epic Hiking. I was born and live in Dinsho, where the headquarters of the Bale Mountains hiking tours is based. Growing up surrounded by wilderness and engaging with nature on a daily basis is the kind of experience that makes anyone fall deeply in love with nature.",
+        "founder.body2": "My primary goal in establishing this company is to promote local tourism and introduce more visitors to the breathtaking beauty of Bale Mountains National Park, as well as Ethiopia as a whole.",
+        "dest.title": "Where to visit in Ethiopia",
+        "dest.intro": "",
+        "packages.title": "Choose Your Expedition",
+        "packages.intro": "Benchmark Bale Mountains packages, per person, twin share, in USD. Read the list as a range, not a fixed table.",
+        "packages.note": "Every figure is a market benchmark, and the differences between tiers can widen or narrow for reasons that have nothing to do with the product itself. Exchange rates: if the birr weakens against the dollar, dollar prices rise. Fuel and transport push 4WD and flight-linked packages harder than camping-only packages. Park and government fees are set in birr and revised periodically. High weeks (December to February, and the Harenna wild coffee harvest from November to January) and small groups of two or fewer raise the price per person. The Addis–Goba flight is excluded from nearly every listing and is the largest line item for the mid and premium tiers.",
+        "itin.title": "Itineraries for Bale Mountains National Park",
+        "itin.intro": "Day-by-day plans for treks of two to ten days, with distances, altitudes and where you sleep.",
+        "wildlife.title": "Wildlife You Won’t Find Anywhere Else",
+        "wildlife.intro": "Ethiopia is home to species found nowhere else on Earth: the Ethiopian wolf, the walia ibex, the gelada baboon. This is endemic wildlife at its most extraordinary. Bale alone holds more than 200 bird species and many mammals.",
+        "wildlife.plateau_title": "Sanetti Plateau",
+        "wildlife.plateau_body": "The largest Afro-alpine area on the African continent, above 3,000 m: grass-and-heather moorland that is the global stronghold of the Ethiopian wolf, with the endemic giant mole-rat beneath it. Lakes, streams, lichen-clad rocks and everlasting flowers cover the plateau.",
+        "wildlife.forest_title": "Harenna Forest",
+        "wildlife.forest_body": "Africa’s largest wild coffee forest, source of the very bean that carries Ethiopia’s name, along with fern pines and fig trees over 30 m tall. Look for the Bale monkey, colobus monkey, giant forest hog, bush pig and forest hyrax.",
+        "wildlife.wolf_title": "Ethiopian Wolf",
+        "wildlife.wolf_body": "The rare and endangered canid of the Afro-alpine moorland. In the Web Valley and on the Sanetti plateau you can watch wolves patrol their territories in the early hours, at a remarkably close distance.",
+        "culture.title": "Culture That Feels Alive",
+        "culture.intro": "Ethiopia doesn’t put its traditions in museums. You’ll witness them daily.",
+        "culture.body1": "Ethiopia doesn’t put its traditions in museums. You’ll witness them daily: the coffee ceremony that inspired the world’s coffee culture, the vibrant Timkat festival, the pastoral ways of the Oromo and Mursi people. This is authentic Africa, unfiltered.",
+        "culture.body2": "Here, life is shaped by altitude, and culture is lived: coffee, cattle, and the Oromo calendar of the year.",
+        "culture.adaba_title": "Adaba–Dodola community trekking",
+        "culture.adaba_body": "Ethiopia’s best-organised community-based trekking area, on the northern slopes of the Bale Mountains. Five simple mountain huts are strung along a route you can walk in one day or five, with local hut-keepers, horse-renters and guides all drawing income from what you spend. Sustainable tourism as a working model, and it still works.",
+        "gallery.title": "Bale through the Seasons",
+        "gallery.intro": "The landscape in pictures.",
+        "reviews.title": "Reviews",
+        "reviews.intro": "What our trekkers say about their Ethiopian adventure.",
+        "contact.title": "Plan Your Expedition",
+        "contact.intro": "Tell us when you want to come, how long you have, and what matters most to you. We design experiences that resonate with your interests and leave you with stories worth telling.",
+        "home.title1": "Where the",
+        "home.title2": "Ethiopian Wolf",
+        "home.title3": "Meets the Sky",
+        "home.exp_title": "Best Expeditions in Bale Mountains",
+        "about.badge_n": "10+",
+        "about.badge_l": "Years of expertise",
+        "about.eyebrow": "Who We Are",
+        "about.body3": "From the moment you arrive, we handle everything. Custom itineraries, expert guiding, cultural immersion, wildlife encounters: we design experiences that resonate with your interests and leave you with stories worth telling. Our founder ensures every tour reflects authentic expertise and a personal connection to this remarkable place.",
+        "exp.title": "Best Expeditions in Bale Mountains",
+        "exp.intro": "The Bale Mountains offer an ideal setting to lace up your boots and discover Ethiopia’s stunning wilderness on foot.",
+        "wildlife.wolf_tag": "Rare and endangered",
+        "culture.quote": "“The tree remembers, and so do we.”",
+        "culture.quote_cite": "Madda Walabu, the home of freedom",
+        "founder.body3": "I am committed to providing clients with an exceptional level of service and creating unforgettable experiences. I believe that through this work, I can contribute to making Ethiopia a world-class tourism destination. I have been working in tourism services and as a mountain guide in the Bale Mountains and its surrounding destinations for more than ten years.",
+        "contact.best": "High weeks are December to February, and the Harenna wild coffee harvest runs from November to January. Ask us about other months.",
+        "contact.form_note": "You can also reach us directly on WhatsApp or by phone.",
+        "site.website": "balemountainsepichiking.com",
+        "site.about_footer": "Born in Dinsho. Trekking and touring all of Ethiopia from our home in the Bale Mountains.",
+        "home.season_title": "When to go",
+        "home.season_intro": "Two periods to keep in mind when you plan your trip.",
+        "contact.faq_title": "Good to know",
+        "home.rotate": "Ethiopian Wolf|Mountain Nyala|Giant Lobelia|Bale Monkey|Wild Coffee",
+        "elev.title": "The Bale traverse, mapped",
+        "elev.intro": "Follow the 10-day route from the juniper woodland at Dinsho to the summit of Tulu Dimtu. Press play to walk it, or pick a stage.",
+        "finder.title": "Find your trek",
+        "finder.intro": "Three quick questions and we will point you to the right trek.",
+        "about.body4": "Bale Mountains isn’t just a destination, it’s where Africa’s highland soul comes alive. Spot endangered species, cast a line in pristine waters, trek through Afro-alpine meadows, or simply breathe in the vastness of one of the continent’s highest parks. We’re based here, but our reach extends across Ethiopia, ready to guide you wherever your curiosity leads.",
+        "why.closing": "There are many luxury, remote and modern in-city resorts and hotels, but at its core Ethiopia isn’t for travelers who want resorts and predictability. It’s for those who want to feel something real: to stand where humans first walked, to taste coffee in its homeland, to watch the sun rise over landscapes that haven’t changed in millennia. Come visit Ethiopia and leave refreshed.",
+        "dest.bale_title": "Bale Mountains National Park",
+        "dest.bale_intro": "One park, many worlds. Most parks are one landscape; Bale is an entire vertical world stacked in one place.",
+        "dest.eth_title": "10 Most Popular Tourist Sites in Ethiopia",
+        "dest.eth_intro": "Ethiopia isn’t just a destination, it’s a journey through time itself.",
+        "dest.cta": "Tell us where you want to go and we will build the route.",
+        "culture.stories_title": "Stories behind the trails",
+        "culture.stories_intro": "The Oromo, the Gadaa system, Madda Walabu, Bale and its sacred places.",
+        "culture.heading": "Oromia, the Oromo people and their culture",
+        "home.bale_tag": "UNESCO World Heritage · 1,500–4,377 m",
+        "home.bale_title": "Bale Mountains National Park",
+        "home.bale_body": "Afro-alpine meadows, rare Ethiopian wolves and the largest Afro-alpine habitat on the continent, a UNESCO World Heritage Site since 2023. One park, many worlds: from the lowland Harenna forest at 1,500 m to Tulu Dimtu at 4,377 m, across roughly 2,200 km². Horseback trekking and pristine wilderness.",
+        "dest.around_title": "Around Bale",
+        "dest.around_intro": "Caves, shrines and historic sites close to the park.",
+        "dest.home_title": "Where to visit in Ethiopia",
+        "dest.home_intro": "Our home is the Bale Mountains, so that is where we go deepest. Our reach extends across Ethiopia, ready to guide you wherever your curiosity leads.",
+        "dest.bale_short": "Afro-alpine meadows, rare Ethiopian wolves and the largest Afro-alpine habitat on the continent, a UNESCO World Heritage Site since 2023. One park, many worlds.",
+        "dest.all_title": "10 Most Popular Tourist Sites in Ethiopia",
+        "dest.all_intro": "Ethiopia isn’t just a destination, it’s a journey through time itself.",
+        "dest.inside_title": "Inside Bale Mountains National Park",
+        "dest.inside_intro": "One park, many worlds. Most parks are one landscape; Bale is an entire vertical world stacked in one place."
+    },
+    "images": {
+        "hero": "/uploads/mxljldp7bfee4d72bbb3.webp",
+        "banner_about": "/uploads/photo-063.webp",
+        "banner_destinations": "/uploads/tq9ctb599e3996b39a.webp",
+        "banner_packages": "/uploads/mxlhwjvl7ba55edadee7.webp",
+        "banner_itineraries": "/uploads/mxlhiy89576449489e74.webp",
+        "banner_wildlife": "/uploads/mxli51n50adf14561234.webp",
+        "banner_culture": "/uploads/tq9d8m04cd450623f7.webp",
+        "banner_gallery": "/uploads/tq9cr42cd2a1685344.webp",
+        "banner_reviews": "/uploads/photo-017.webp",
+        "banner_contact": "/uploads/photo-044.webp",
+        "about_main": "/uploads/tqab0t52cda5f74b04.webp",
+        "about_side": "/uploads/tqab09d1650b0e086c.webp",
+        "founder": "/uploads/photo-039.webp",
+        "wolf": "/uploads/tq9bqkfeab89e464bc.webp",
+        "forest": "/uploads/mxlivucl6b84596297c2.webp",
+        "plateau": "/uploads/tq9cu71ef829ec6c48.webp",
+        "culture_main": "/uploads/mxljcaaz131fa0c5269f.webp",
+        "culture_adaba": "/uploads/photo-014.webp",
+        "cta": "/uploads/photo-057.webp",
+        "logo_light": "",
+        "bale_park": "/uploads/tq9dqd0e6ca701ad9d.webp"
+    },
+    "packages": [
+        {
+            "id": "pk0",
+            "days": "3",
+            "unit": "Days",
+            "title": "Bale Mountains Tour",
+            "route": "Addis → Adama → Asela → Dinsho",
+            "meta": [
+                "🚗 Surface transport",
+                "🏕️ Lodge and camp mix"
+            ],
+            "highlights": [
+                "Rift Valley escarpment on the way",
+                "Lodge and camp mix",
+                "Entry-level price, the baseline for comparison"
+            ],
+            "price": "$350",
+            "badge": "",
+            "featured": false,
+            "img": "/uploads/photo-016.webp"
+        },
+        {
+            "id": "pk1",
+            "days": "3",
+            "unit": "Days",
+            "title": "Bale Trek, Camping",
+            "route": "Same road, then the forest-edge trail above Dinsho",
+            "meta": [
+                "⛺ Camping",
+                "🥾 Guide"
+            ],
+            "highlights": [
+                "Camping, park fees, meals and guide",
+                "Hagenia and juniper woodland",
+                "Warthog trails",
+                "About $150–250 above the 3-day tour"
+            ],
+            "price": "$500–600",
+            "badge": "",
+            "featured": false,
+            "img": "/uploads/photo-010.webp"
+        },
+        {
+            "id": "pk2",
+            "days": "3",
+            "unit": "Days",
+            "title": "Bale Trek with Lodge, Flight to Goba",
+            "route": "Fly to Goba, then up to the Sanetti plateau",
+            "meta": [
+                "✈️ Flight to Goba",
+                "🏨 Lodge"
+            ],
+            "highlights": [
+                "Sanetti plateau and Tulu Dimtu",
+                "Rift Valley birdlife from the plane",
+                "Bale escarpment road up to the plateau",
+                "About $250–400 above the 3-day tour"
+            ],
+            "price": "$600–750",
+            "badge": "",
+            "featured": false,
+            "img": "/uploads/photo-034.webp"
+        },
+        {
+            "id": "pk3",
+            "days": "3",
+            "unit": "Days",
+            "title": "Bale Trek, Full Service",
+            "route": "Direct road transfer from Addis, door to door",
+            "meta": [
+                "🚙 Private air-con vehicle",
+                "🍽️ All meals"
+            ],
+            "highlights": [
+                "Private air-conditioned vehicle",
+                "All meals included",
+                "No overland stops",
+                "About $320–450 above the 3-day tour"
+            ],
+            "price": "$670–800",
+            "badge": "",
+            "featured": false,
+            "img": "/uploads/photo-067.webp"
+        },
+        {
+            "id": "pk4",
+            "days": "4",
+            "unit": "Days",
+            "title": "Bale Trekking, Camp and Pack Horses",
+            "route": "4x4 from Addis; on foot Dinsho → Habera waterfall → Sodota → Adeley → back down through the forest",
+            "meta": [
+                "⛺ Camp, cook, pack horses",
+                "🚫 No transport"
+            ],
+            "highlights": [
+                "Camp, cook and pack horses",
+                "Park fees included",
+                "Surface trip, no transport included"
+            ],
+            "price": "$300",
+            "badge": "",
+            "featured": false,
+            "img": "/uploads/photo-044.webp"
+        },
+        {
+            "id": "pk5",
+            "days": "4",
+            "unit": "Days",
+            "title": "Bale Mountains, 4x4 and Flight",
+            "route": "Flight to Goba, road south to the Sof Omar caves, into Harenna forest",
+            "meta": [
+                "🚙 4x4",
+                "✈️ Flight",
+                "🏨 Hotel in Addis"
+            ],
+            "highlights": [
+                "Sof Omar caves",
+                "Harenna forest for wild coffee",
+                "Hotel in Addis",
+                "About $350 above the 3-day tour"
+            ],
+            "price": "$700",
+            "badge": "",
+            "featured": false,
+            "img": "/uploads/photo-082.webp"
+        },
+        {
+            "id": "pk6",
+            "days": "4",
+            "unit": "Days",
+            "title": "Private Group Tier",
+            "route": "Private vehicle throughout",
+            "meta": [
+                "🚙 Private vehicle",
+                "🏨 Harenna forest lodge"
+            ],
+            "highlights": [
+                "Private vehicle throughout",
+                "Harenna forest lodge",
+                "Everything on the route at your own pace",
+                "About $500–750 above the 3-day tour"
+            ],
+            "price": "$850–1,100",
+            "badge": "",
+            "featured": false,
+            "img": "/uploads/photo-064.webp"
+        },
+        {
+            "id": "pk7",
+            "days": "5",
+            "unit": "Days",
+            "title": "Bale Mountains",
+            "route": "Adds Madda Walabu and Dire Sheik Hussein",
+            "meta": [
+                "🧭 Cultural sites"
+            ],
+            "highlights": [
+                "Adds Madda Walabu",
+                "Adds Dire Sheik Hussein",
+                "About $60 above the 3-day tour"
+            ],
+            "price": "$410",
+            "badge": "",
+            "featured": false,
+            "img": "/uploads/mxlhb2u3cd7818770325.webp"
+        },
+        {
+            "id": "pk8",
+            "days": "6",
+            "unit": "Days",
+            "title": "Bale Mountains",
+            "route": "Adds the deep Sanetti plateau crossing and the Sof Omar caves",
+            "meta": [
+                "🦅 Plateau crossing"
+            ],
+            "highlights": [
+                "Deep Sanetti plateau crossing",
+                "Sof Omar caves",
+                "About $120 above the 3-day tour"
+            ],
+            "price": "$470",
+            "badge": "",
+            "featured": false,
+            "img": "/uploads/mxlh6jvy40cf9de4e6fa.webp"
+        },
+        {
+            "id": "pk9",
+            "days": "7",
+            "unit": "Days",
+            "title": "Bale Mountains",
+            "route": "Adds the Simien Mountains, by flight",
+            "meta": [
+                "✈️ Flight to Simien"
+            ],
+            "highlights": [
+                "Bale Mountains circuit",
+                "Simien Mountains by flight",
+                "About $220 above the 3-day tour"
+            ],
+            "price": "$570",
+            "badge": "",
+            "featured": false,
+            "img": "/uploads/photo-052.webp"
+        },
+        {
+            "id": "pk10",
+            "days": "8",
+            "unit": "Days",
+            "title": "Bale Mountains Trekking",
+            "route": "Extended Harenna forest and wild coffee country, with free days",
+            "meta": [
+                "☕ Wild coffee country"
+            ],
+            "highlights": [
+                "Extended time in the Harenna forest",
+                "Wild coffee country",
+                "Free days",
+                "About $190 above the 3-day tour"
+            ],
+            "price": "$540",
+            "badge": "",
+            "featured": false,
+            "img": "/uploads/photo-046.webp"
+        },
+        {
+            "id": "pk11",
+            "days": "10",
+            "unit": "Days",
+            "title": "Bale Mountains Trekking",
+            "route": "Dinsho → Adele → Sodota → Keyrensa → Rafu → Garba Guracha → Tulu Dimtu → Harenna Forest",
+            "meta": [
+                "⛺ All campsites",
+                "🌿 Full traverse"
+            ],
+            "highlights": [
+                "Full route in the 10-day itinerary",
+                "Rafu stone forest and Tulu Dimtu",
+                "Harenna Forest and Bale monkey",
+                "Ask us for a price"
+            ],
+            "price": "",
+            "badge": "",
+            "featured": false,
+            "img": "/uploads/mxlhdwrs0c153bb29dc2.webp"
+        }
+    ],
+    "destinations": [
+        {
+            "name": "Sanetti Plateau",
+            "desc": "The largest Afro-alpine area on the African continent. Grass-and-heather moorland that is the global stronghold of the Ethiopian wolf, with the endemic giant mole-rat beneath it. Giant lobelia, lakes and streams dot the plateau, and Tulu Dimtu rises above it.",
+            "tag": "Afro-Alpine · above 3,000 m",
+            "meta": [
+                "Ethiopian wolf country",
+                "Tulu Dimtu 4,377 m"
+            ],
+            "img": "/uploads/mxkm83h0f4a13b988a3e.webp",
+            "bale": true,
+            "home": false
+        },
+        {
+            "name": "Harenna Forest",
+            "desc": "A lush, montane tropical evergreen woodland on the southern slopes of the range and the second-largest forest in Ethiopia. Africa’s largest wild coffee forest, with fern pines and fig trees over 30 m tall. With a bit of luck you may spot the elusive Bale monkey, a bamboo specialist found only here.",
+            "tag": "Montane Forest · 1,450–3,200 m",
+            "meta": [
+                "Wild coffee forest",
+                "Bale monkey"
+            ],
+            "img": "/uploads/mxkmferu964d7c689c59.webp",
+            "bale": true,
+            "home": false
+        },
+        {
+            "name": "Dinsho & Gaysay Plains",
+            "desc": "Where the national park headquarters is based, with solid facilities and fantastic chances to spot mountain nyala, warthogs and bushbuck on the Dinsho and Gaysay plains of juniper and hagenia woodland. You can rent tents, sleeping bags and mattresses at the park entrance, or have them arranged by our team.",
+            "tag": "Woodland · park headquarters",
+            "meta": [
+                "Park headquarters",
+                "Mountain nyala"
+            ],
+            "img": "/uploads/mxkmh4nab8b438b8f9b5.webp",
+            "bale": true,
+            "home": false
+        },
+        {
+            "name": "Web Valley",
+            "desc": "The Web Valley campsites sit close to the picturesque plains of the high plateaus, where you can watch majestic Ethiopian wolves patrol their territories in the early hours. Also home to spotted hyenas, golden jackals, olive baboons and mountain nyala, with incredible birdlife.",
+            "tag": "Wolf country · high plateau edge",
+            "meta": [
+                "Ethiopian wolves",
+                "Close-range viewing"
+            ],
+            "img": "/uploads/photo-044.webp",
+            "bale": true,
+            "home": false
+        },
+        {
+            "name": "Wassema & Rafu Stone Forest",
+            "desc": "Hike up to the Mount Wassema camp for sweeping, panoramic views of the surrounding plains and pyramid-shaped peaks. The following day, continue across the park to the Stone Forest at Rafu Campsite, where ancient volcanic activity has left a surreal landscape of basalt pillars and massive granite boulders.",
+            "tag": "Volcanic landscape · 3,950–4,050 m",
+            "meta": [
+                "Panoramic views",
+                "Basalt pillars"
+            ],
+            "img": "/uploads/photo-003.webp",
+            "bale": true,
+            "home": false
+        },
+        {
+            "name": "Garba Guracha (“Black Lake”)",
+            "desc": "Garba Guracha, the “black lake”, is the biggest lake on the Sanetti plateau. After reaching the campsite at 4,100 m, take a walk around the lake and watch the variety of birds that usually stay around it.",
+            "tag": "Lake on the plateau · 4,100 m",
+            "meta": [
+                "Birdwatching",
+                "Camping"
+            ],
+            "img": "/uploads/photo-062.webp",
+            "bale": true,
+            "home": false
+        },
+        {
+            "name": "Harenna Bamboo & Waterfall Trail",
+            "desc": "Less than an hour’s walk from the center of Rira in the Harenna Forest, a series of waterfalls cascades one after the other, hidden deep within a narrow, bamboo-lined gorge. The round trip from the park’s sub-headquarters takes about two hours.",
+            "tag": "Forest walk · about 2 hours",
+            "meta": [
+                "Half-day walk",
+                "Natural rock bridge"
+            ],
+            "img": "/uploads/photo-082.webp",
+            "bale": true,
+            "home": false
+        },
+        {
+            "name": "Adaba–Dodola Community Trekking",
+            "desc": "Ethiopia’s best-organised community-based trekking area, on the northern slopes of the Bale Mountains above the lowland towns of Adaba and Dodola. Five simple mountain huts are strung along a route you can walk in one day or five, with local hut-keepers, horse-renters and guides all drawing income from what you spend.",
+            "tag": "Horseback & forest · from 2,400 m",
+            "meta": [
+                "1 to 5 day routes",
+                "Five mountain huts"
+            ],
+            "img": "/uploads/photo-014.webp",
+            "bale": true,
+            "home": false
+        },
+        {
+            "name": "Sof Omar Caves",
+            "desc": "Ninety-five kilometers from Robe and about 115 km from the park headquarters, the caves run more than 1.5 km underground, one of Africa’s longest explored cave systems. Stalactites like frozen waterfalls, a cathedral chamber and a silence that swallows footsteps. Above the cave, the Walmel waterfall pours through indigenous forest.",
+            "tag": "Cave system · southern Bale",
+            "meta": [
+                "Underground river",
+                "Walmel waterfall"
+            ],
+            "img": "/uploads/tq9b9gb5228661a0a3.jpg",
+            "bale": true,
+            "home": false
+        },
+        {
+            "name": "Dire Sheik Hussein",
+            "desc": "The shrine lies on the northeastern edge of Bale, on the bank of the Wabe Shebele River, about 180 km from the park headquarters. Sheik Hussein is remembered as a healer and spiritual teacher, and the holy water and soil around the shrine are still taken home as blessing. An active place of worship: visit with respect.",
+            "tag": "Pilgrimage shrine · Wabe Shebele River",
+            "meta": [
+                "Active shrine",
+                "Visit with respect"
+            ],
+            "img": "/uploads/tq9din841099c1f4c7.jpg",
+            "bale": true,
+            "home": false
+        },
+        {
+            "name": "Madda Walabu",
+            "desc": "“The home of freedom.” Maddaa means source, Walaabuu means freedom. From the mid-14th century this was the beating heart of the Oromo world, where the Gadaa governance was revived and power passed peacefully under the sacred Odaa sycamore tree.",
+            "tag": "Historic Oromo site · southern Bale",
+            "meta": [
+                "Gadaa heritage",
+                "Odaa tree"
+            ],
+            "img": "/uploads/tq9b1tec3b37c3454f.jpg",
+            "bale": true,
+            "home": false
+        },
+        {
+            "name": "Lalibela",
+            "desc": "The “New Jerusalem” of Africa. Eleven medieval churches carved from solid rock, still active places of worship. A UNESCO World Heritage Site that defies belief.",
+            "tag": "Rock-hewn churches · Northern Ethiopia",
+            "meta": [
+                "UNESCO site",
+                "Active churches"
+            ],
+            "img": "/uploads/tq8fyrd73ed4fe1521.webp",
+            "bale": false,
+            "home": true
+        },
+        {
+            "name": "Simien Mountains",
+            "desc": "Dramatic escarpments, gelada baboons, and walia ibex roaming cliffs that rival the Grand Canyon. Trekking paradise.",
+            "tag": "National park · Northern Ethiopia",
+            "meta": [
+                "Gelada baboon",
+                "Walia ibex"
+            ],
+            "img": "/uploads/tq9dkwf8e3c0d91d3c.webp",
+            "bale": false,
+            "home": true
+        },
+        {
+            "name": "Danakil Depression",
+            "desc": "One of the hottest and lowest places on Earth. Neon-colored sulfur springs, salt flats, and active volcanoes, like stepping onto another planet.",
+            "tag": "Volcanic desert · Afar region",
+            "meta": [
+                "Sulfur springs",
+                "Salt flats"
+            ],
+            "img": "/uploads/tq8gaj4fffb3ee6a0f.webp",
+            "bale": false,
+            "home": true
+        },
+        {
+            "name": "Axum (Aksum)",
+            "desc": "Ancient kingdom of the Queen of Sheba. Towering obelisks, the claimed resting place of the Ark of the Covenant, and 2,000 years of history.",
+            "tag": "Ancient kingdom · Northern Ethiopia",
+            "meta": [
+                "Obelisks",
+                "2,000 years of history"
+            ],
+            "img": "/uploads/tq9b9v0c96e9a15d85.webp",
+            "bale": false,
+            "home": true
+        },
+        {
+            "name": "Omo Valley",
+            "desc": "Meet the Mursi, Hamer and Karo people, whose cultures have endured for centuries. Body painting, lip plates, and bull-jumping ceremonies.",
+            "tag": "Living cultures · Southern Ethiopia",
+            "meta": [
+                "Mursi, Hamer, Karo",
+                "Bull-jumping"
+            ],
+            "img": "/uploads/tq9dmi2225442fcc10.webp",
+            "bale": false,
+            "home": true
+        },
+        {
+            "name": "Harar Jugol",
+            "desc": "The walled Islamic city. 368 alleys, 82 mosques, and hyena feeding at dusk. A living museum of Ethiopian Muslim culture.",
+            "tag": "Walled city · Eastern Ethiopia",
+            "meta": [
+                "Walled city",
+                "Hyena feeding at dusk"
+            ],
+            "img": "/uploads/tq9dfba27c729c71f6.jpg",
+            "bale": false,
+            "home": true
+        },
+        {
+            "name": "Gondar",
+            "desc": "The “Camelot of Africa.” Royal castles and palaces from the 17th century, surrounded by mountains and steeped in legend.",
+            "tag": "Royal castles · Northern Ethiopia",
+            "meta": [
+                "Royal castles",
+                "17th century"
+            ],
+            "img": "/uploads/tq9ddy3a8ed7d082bd.webp",
+            "bale": false,
+            "home": false
+        },
+        {
+            "name": "Blue Nile Falls (Tis Abay)",
+            "desc": "“Smoking Water.” The Blue Nile plunges 45 meters into a misty gorge, Ethiopia’s most iconic natural wonder.",
+            "tag": "Waterfall · Northern Ethiopia",
+            "meta": [
+                "“Smoking Water”",
+                "45 m drop"
+            ],
+            "img": "/uploads/tq9die215a47a9ed15.jpg",
+            "bale": false,
+            "home": false
+        },
+        {
+            "name": "Addis Ababa",
+            "desc": "The capital and gateway. The National Museum (Lucy, the 3.2-million-year-old ancestor), Merkato (Africa’s largest open-air market), and Entoto Mountain views.",
+            "tag": "The capital · Gateway to Ethiopia",
+            "meta": [
+                "National Museum",
+                "Merkato & Entoto"
+            ],
+            "img": "/uploads/tq9dngeb331b8b69b4.webp",
+            "bale": false,
+            "home": false
+        }
+    ],
+    "why": [
+        {
+            "icon": "",
+            "title": "Timeless History",
+            "body": "Walk through 3 million years of human heritage. Explore Axum’s towering obelisks, wander the medieval castles of Gondar, and stand in Lalibela’s churches carved from solid rock in the 12th century. This is history you can touch."
+        },
+        {
+            "icon": "",
+            "title": "Landscapes That Take Your Breath Away",
+            "body": "Trek the Simien Mountains, where gelada baboons roam cliffs that rival the Grand Canyon. Ride horseback through the Bale Mountains’ Afro-alpine meadows, or descend into the Danakil’s neon-colored sulfur springs, like stepping onto another planet."
+        },
+        {
+            "icon": "",
+            "title": "Wildlife You Won’t Find Anywhere Else",
+            "body": "Ethiopia is home to species found nowhere else on Earth: the Ethiopian Wolf, the walia ibex, the gelada baboon. This is endemic wildlife at its most extraordinary."
+        },
+        {
+            "icon": "",
+            "title": "Culture That Feels Alive",
+            "body": "Ethiopia doesn’t put its traditions in museums. You’ll witness them daily: the coffee ceremony that inspired the world’s coffee culture, the vibrant Timkat festival, the pastoral ways of the Oromo and Mursi people. This is authentic Africa, unfiltered."
+        },
+        {
+            "icon": "",
+            "title": "The Birthplace of Coffee",
+            "body": "Skip the tourist traps. In Ethiopia, coffee is a ritual, a ceremony, a way of life. Sit with locals, roast the beans, brew it the traditional way, and taste what real coffee was meant to be."
+        },
+        {
+            "icon": "",
+            "title": "Adventure Without the Crowds",
+            "body": "While other destinations overflow with tourists, Ethiopia still feels like discovery. You’ll have ancient churches to yourself, trails to explore in solitude, and experiences that don’t feel staged."
+        },
+        {
+            "icon": "",
+            "title": "Warm Hospitality",
+            "body": "Ethiopians are proud of their heritage and genuinely welcoming to visitors. You’re not a tourist here, you’re a guest."
+        },
+        {
+            "icon": "",
+            "title": "The Land of 13 Months of Sunshine",
+            "body": "Step into the “Land of 13 Months of Sunshine,” where Ethiopia follows its own ancient and unique calendar. Running seven to eight years behind the Gregorian system, it gives every visitor a literal step back in time. With twelve 30-day months and a short thirteenth month, experiencing time here is as unforgettable as the journey itself."
+        }
+    ],
+    "stories": [
+        {
+            "tag": "Oromia",
+            "title": "Oromia, the Oromo people and the culture",
+            "body": [
+                "The Oromo are the largest ethnic group in Ethiopia, speaking Afaan Oromoo, a Cushitic language with a rich oral tradition of poetry, song and storytelling. The Qallu are the elders who settle disputes and bless the harvest, and Oromo society is organized around the Gadaa system, a generational age-grade tradition that governs leadership, marriage and community life.",
+                "Oromia, the autonomous region encircling Ethiopia’s heartland, stretches across diverse landscapes, from the Rift Valley lakes and the Bale Mountains to the Jimma forests and the legendary Sof Omar caves. The region is Ethiopia’s agricultural heart, growing coffee, tea, maize and sorghum, alongside pastoralist lowlands and wildlife-rich reserves.",
+                "Culture remains vivid: the buna coffee ceremony, honey wine, spiced butter, colorful woven buluko cloth, the buna and jebena traditions, and dances performed with the krar, begena and kebero drums. Harvest festivals, Timkat processions and the Irreecha thanksgiving of the Oromo calendar punctuate the year."
+            ],
+            "img": "/uploads/tq9d1s187340a57504.jpg"
+        },
+        {
+            "tag": "Gadaa",
+            "title": "The Gadaa system",
+            "body": [
+                "Gadaa is the Oromo’s own democratic constitution, worked out over many generations and still the living backbone of their society. A person is born into a generation, and every eight years the Gadaa class advances one age-grade, taking on new duties and new rights: from childhood, through herding and warriorhood, to marriage and the elder council, and finally to the abbaa gadaa, the father of the Gadaa, the community’s leader.",
+                "The system rests on the odaa tree, the sacred sycamore under which assemblies are held and law is made and enforced. In short: leadership passes peacefully from generation to generation, law is public and made by the people, and no one stands above the law but all are bound by it. It is why Oromo leaders still take their oath on the odaa tree, and why Madda Walabu, where this system was revived in the 14th century, remains its spiritual capital."
+            ],
+            "img": "/uploads/mxlj93hvb1cfef77e16a.webp"
+        },
+        {
+            "tag": "Madda Walabu",
+            "title": "Madda Walabu: the home of freedom",
+            "body": [
+                "Welcome to Madda Walabu, “the home of freedom.” Say it slowly: Maddaa means source, Walaabuu means freedom. It stands on the northern edge of the Genale River basin, 227 km from Bale Robe, or 72 km beyond Negele town.",
+                "From the mid-14th century, this was the beating heart of the Oromo world: the place where the Gadaa governance was revived and reformed to full strength, where power passed peacefully from one generation’s leader to the next under the shade of the sacred Odaa sycamore tree, with no killings, no thefts and no allegations. In the Oromo mind, Madda Walabu is where Oromo civilization itself was born.",
+                "Look up at the hillside and you will find the tomb of General Waqo Gutu (1916–1998), the Oromo resistance leader who fought the Derg regime and gave his life for the right of self-determination. Beside him lie other sons of the district: Colonel Haji Adam Jilo, Haji Adam Saddo and General Hussein Bune, the Bale generation of the liberation struggle.",
+                "The Oromo say it plainly: Maddaa Walaabuu, here the Oromo voice was first raised. Stand a moment in silence. The tree remembers, and so do we."
+            ],
+            "img": "/uploads/tq9cbj4a2ae6586b81.jpg"
+        },
+        {
+            "tag": "Bale",
+            "title": "Bale: the land of mountains, coffee and the Oromo heart",
+            "body": [
+                "Welcome to Bale, the rugged heart of southeastern Oromia, where the Bale Mountains rise in tiers from the Rift Valley floor to over 4,000 meters, and the Harenna forest still shelters the rare Bale monkey and the mountain nyala.",
+                "Here, life is shaped by altitude. In the lowlands of the Wabe Shebele and Gasera gorges, families farm maize, sorghum, teff and coffee. This is one of Ethiopia’s coffee cradles, and the buna ceremony here still runs from the moment green cherries are picked to the slow roasting over a charcoal brazier. On the slopes, you meet agro-pastoral Oromo herders driving cattle, goats and sheep through the highlands, and pastoral communities in the lowlands whose life turns on wells, rain and the long walk to market.",
+                "Follow the sound of the dibbee drum and you will find the culture alive: the dabbare honey wine shared from a woven grass vessel, buluko cloth dyed in Oromo motifs, and the krar of the wandering minstrel. The year is marked by the Irreecha thanksgiving at Irreecha Hora, by Timkat processions, by the muda cattle-ritual calendar, and by the great Gadaa horra assemblies, where a generation passes its power to the next in the open air.",
+                "Bale is not simply a landscape you pass through. It is a way of living: coffee, cattle, and the Oromo calendar of the year."
+            ],
+            "img": "/uploads/tq9cw54f22c0967afe.jpg"
+        },
+        {
+            "tag": "Sacred places",
+            "title": "Dire Sheik Hussein and Sof Omar: two shrines of Bale",
+            "body": [
+                "First, Dire Sheik Hussein. The shrine lies on the northeastern edge of Bale, on the bank of the Wabe Shebele River, about 180 km from the Bale Mountains National Park headquarters. Here rests Sheik Hussein, a figure remembered as a healer and spiritual teacher, whose blessing was sought by Oromo families for children, for marriage and for a safe journey. The holy water and the soil around the shrine are still taken home as blessing. Mothers bring babies here for the magaarsa blessing, and the compound fills with color on feast days, when drums and coffee flow and vows are kept.",
+                "Now, the Caves of Mystery, Sof Omar. Ninety-five kilometers from Robe and about 115 km from the park headquarters, the caves run more than 1.5 kilometers underground, one of Africa’s longest explored cave systems. The story goes that Sheikh Sof Omar, who gave the caves their name, sheltered inside; they later served as a refuge during the Derg era and as a passage on the old road to Madda Walabu. Stalactites like frozen waterfalls, a cathedral chamber, and a silence that swallows footsteps. Above the cave, the Walmel waterfall pours through indigenous forest, the same water that carved the chambers below.",
+                "Two stops, one story: faith above the surface, courage beneath it. Carry nothing but your eyes and your respect. Note: the shrine is an active place of worship. Dress modestly, remove shoes where asked, keep voices low, and ask permission before photographing worshippers."
+            ],
+            "img": "/uploads/tq9cc2a3d731ac26d7.jpg"
+        }
+    ],
+    "experiences": [
+        {
+            "id": "trek-multi",
+            "tab": "Multi-Day Treks",
+            "tag": "Trekking",
+            "title": "Multiple Days Treks",
+            "body": [
+                "You can truly appreciate the stunning landscapes and diverse wildlife by lacing up your boots for a trek, whether on foot or horseback. Embarking on a multi-day journey is the ultimate way to maximize your time in the park.",
+                "Hike from one camp to the next over several days, pausing at the most scenic viewpoints along the route. Sleeping beneath the open sky is an incredible experience here, as the pristine, unpolluted air allows the night sky to shine brilliantly with stars."
+            ],
+            "highlights": [
+                "Multi-day treks from 2 to 14 days",
+                "Overnight stays at designated campsites",
+                "Routes and durations customized to your fitness",
+                "Fairly accessible with moderate physical conditioning",
+                "Horseback riding available inside the national park"
+            ],
+            "wa": "Hello, I would like to plan a multi-day trek in the Bale Mountains.",
+            "img": "/uploads/tq9g32284117b7e6dc.jpg"
+        },
+        {
+            "id": "trek-camping",
+            "tab": "Camping",
+            "tag": "Camping",
+            "title": "Camping in the Bale Mountains",
+            "body": [
+                "Setting up camp is a brilliant method for discovering the wild heart of the national park. While the campsites offer basic amenities, they more than make up for it with breathtaking scenery, and each location boasts its own distinct character.",
+                "Positioned 17 to 22 kilometers apart and situated at elevations between 3,000 and 4,100 meters above sea level, it takes less than a single day’s walk to journey from one site to the next."
+            ],
+            "highlights": [
+                "Campsites 17 to 22 km apart",
+                "Elevations of 3,000 to 4,100 m",
+                "Basic amenities, breathtaking scenery",
+                "Each campsite has its own distinct character",
+                "Tents, sleeping bags and mattresses can be arranged"
+            ],
+            "wa": "Hello, I would like to ask about camping in the Bale Mountains.",
+            "img": "/uploads/photo-022.webp"
+        },
+        {
+            "id": "trek-dinsho",
+            "tab": "Dinsho",
+            "tag": "Dinsho",
+            "title": "Dinsho",
+            "body": [
+                "If you are only planning a single night in the mountains, camping at Dinsho is an excellent choice. This is where the national park headquarters is based, offering solid facilities and fantastic opportunities to spot wildlife such as mountain nyala, warthogs and bushbuck.",
+                "You can rent tents, sleeping bags and mattresses right at the park entrance, or have them arranged by our guides at Dinsho, who can also organize personalized itineraries and expert guides. For the best quality and peace of mind, we recommend booking these arrangements directly through us."
+            ],
+            "highlights": [
+                "National park headquarters",
+                "Mountain nyala, warthogs and bushbuck",
+                "Rent tents, sleeping bags and mattresses",
+                "Personalized itineraries and expert guides",
+                "Book directly with us for best quality"
+            ],
+            "wa": "Hello, I would like to ask about a night at Dinsho.",
+            "img": "/uploads/mxkmh4nab8b438b8f9b5.webp"
+        },
+        {
+            "id": "trek-web",
+            "tab": "Web Valley",
+            "tag": "Ethiopian wolf",
+            "title": "Web Valley: Ethiopian wolves at dawn",
+            "body": [
+                "The Web Valley campsites sit close to the picturesque plains of the high plateaus, an area where you can watch majestic Ethiopian wolves patrol their territories during the early hours.",
+                "This region is also home to spotted hyenas, golden jackals, olive baboons and mountain nyala, along with a variety of other fascinating species and incredible birdlife. It provides a rare opportunity to observe the wolves from a remarkably close distance."
+            ],
+            "highlights": [
+                "Ethiopian wolves patrol in the early hours",
+                "Spotted hyenas and golden jackals",
+                "Olive baboons and mountain nyala",
+                "Incredible birdlife",
+                "Wolves observed from a remarkably close distance"
+            ],
+            "wa": "Hello, I’d like to book an Ethiopian wolf trek in the Web Valley.",
+            "img": "/uploads/mxkmkg59e1e7bf5d3489.webp"
+        },
+        {
+            "id": "trek-wassema",
+            "tab": "Wassema & Rafu",
+            "tag": "Stone Forest",
+            "title": "Wassema and Rafu Campsite",
+            "body": [
+                "From the Web Valley, we suggest hiking up to the Mount Wassema camp, which provides sweeping, panoramic vistas of the surrounding plains and pyramid-shaped peaks.",
+                "The following day, continue your trek across the park until you reach the Stone Forest at Rafu Campsite. Here, the impact of ancient volcanic activity is visible through a surreal and spectacular landscape of basalt pillars and massive granite boulders."
+            ],
+            "highlights": [
+                "Mount Wassema camp, panoramic vistas",
+                "Pyramid-shaped peaks",
+                "The Stone Forest at Rafu Campsite",
+                "Basalt pillars and massive granite boulders",
+                "Klipspringer and rock hyrax on the rocky slopes"
+            ],
+            "wa": "Hello, I would like to ask about the Wassema and Rafu trek.",
+            "img": "/uploads/photo-003.webp"
+        },
+        {
+            "id": "trek-plateau",
+            "tab": "Sanetti & Tulu Dimtu",
+            "tag": "Sanetti plateau",
+            "title": "Sanetti Plateau and Tulu Dimtu",
+            "body": [
+                "A long trek across the largest Afro-alpine part of the African continent, the Sanetti plateau, most of it above 4,000 m. On the way you can spot the Ethiopian wolf, raptors, the Ethiopian highland hare and rodent species. At Garba Guracha, the “black lake”, the biggest lake on the plateau, you will see a variety of birds.",
+                "Climb Tulu Dimtu, Ethiopia’s second-highest peak at 4,377 m, for spectacular views of the surrounding areas. Everlasting flowers cover the plateau, and highland birdwatching includes red-winged starling, mountain buzzard, spot-breasted plover and black-headed siskin."
+            ],
+            "highlights": [
+                "Largest Afro-alpine area in Africa",
+                "Tulu Dimtu, 4,377 m, Ethiopia’s second-highest peak",
+                "Garba Guracha, the “black lake”",
+                "Ethiopian wolf, highland hare and raptors",
+                "Everlasting flowers cover the plateau"
+            ],
+            "wa": "Hello, I would like to ask about trekking the Sanetti Plateau and Tulu Dimtu.",
+            "img": "/uploads/mxlgzntc68d04269f37a.webp"
+        },
+        {
+            "id": "trek-harenna",
+            "tab": "Harenna Forest",
+            "tag": "Forest and waterfalls",
+            "title": "Harenna Forest and Waterfall Trail",
+            "body": [
+                "The Harenna Forest is a lush, montane tropical evergreen woodland on the southern slopes of the range, from 1,450 to 3,200 meters, and the second-largest forest in Ethiopia. It is renowned for its indigenous flora, mammals, amphibians and birds, many found nowhere else. With a bit of luck, you might spot the elusive Bale monkey.",
+                "Less than an hour’s walk from the center of Rira, a series of waterfalls cascades one after the other, hidden deep within a narrow, bamboo-lined gorge. The round trip from the park’s sub-headquarters takes about two hours, crossing the river by a natural rock bridge."
+            ],
+            "highlights": [
+                "Montane forest, 1,450 to 3,200 m",
+                "Bale monkey, a bamboo specialist",
+                "Gushrale Peak trail with views over the forest",
+                "Bamboo-lined waterfall gorge near Rira",
+                "About two hours round trip from the sub-headquarters"
+            ],
+            "wa": "Hello, I would like to ask about the Harenna Forest trek.",
+            "img": "/uploads/mxkmferu964d7c689c59.webp"
+        },
+        {
+            "id": "trek-horseback",
+            "tab": "Horseback: Adaba–Dodola",
+            "tag": "Community trekking",
+            "title": "Adaba–Dodola Horseback and Community Trekking",
+            "body": [
+                "Ethiopia’s best-organised community-based trekking area lies on the northern slopes of the Bale Mountains, above the lowland towns of Adaba and Dodola. The project began in 1995 with German development co-operation, when the forest was being cut down at some three per cent a year; the WAJIB community model gave local households exclusive user rights and a share of the tourism income.",
+                "Today the forest is a network of trails and five simple mountain huts, strung along a route you can walk in one day or five. The trail rises from about 2,400 m through changing forest and open moorland toward Tulu Dimtu, with the first campsite at Changiti, 15 km above Dodola, where you pick up your horse. Expect five to seven hours in the saddle on a typical day."
+            ],
+            "highlights": [
+                "Five simple mountain huts",
+                "Black-and-white colobus monkey, Ethiopian wolf, Stark’s hare",
+                "Five to seven hours in the saddle on a typical day",
+                "Local hut-keepers, horse-renters and guides",
+                "A day that ends with buluko cloth and dabbare honey wine"
+            ],
+            "wa": "Hello, I would like to ask about horseback trekking at Adaba–Dodola.",
+            "img": "/uploads/mxkmz3i8a48741ee1c78.webp"
+        }
+    ],
+    "wildlife": [
+        {
+            "name": "Mountain Nyala",
+            "desc": "Graze at the park gate at Dinsho among juniper and hagenia woodland, and are also seen in the Web Valley and on the way to Adele.",
+            "badge": "Dinsho · Web Valley",
+            "img": "/uploads/mxli8xdpd2856f7a1300.webp"
+        },
+        {
+            "name": "Bale Monkey",
+            "desc": "A bamboo specialist, endemic exclusively to the Harenna Forest. With a bit of luck you might spot it.",
+            "badge": "Harenna Forest only",
+            "img": "/uploads/mxlibvf692b125cce629.webp"
+        },
+        {
+            "name": "Giant Mole-Rat",
+            "desc": "The endemic rodent of the national park, seen on the heathland between Adele and Sodota.",
+            "badge": "Sanetti Plateau",
+            "img": "/uploads/mxliclyh1135cec553d6.webp"
+        },
+        {
+            "name": "Lammergeier & Verreaux’s Eagle",
+            "desc": "The lammergeier and Verreaux’s eagles keep their nests in the Marraro Valley, on the way to Wassema.",
+            "badge": "Marraro Valley",
+            "img": "/uploads/mxligtf1d9fc60316786.webp"
+        },
+        {
+            "name": "Black-and-White Colobus",
+            "desc": "Seen in the forest around Dinsho, on the hike down from Adele, and in the Harenna forest.",
+            "badge": "Dinsho · Harenna",
+            "img": "/uploads/tq9bzv93a8fee5a7fa.webp"
+        },
+        {
+            "name": "Blue-winged Goose",
+            "desc": "Seen on the drive toward the Harenna forest, along with ruddy shelduck and wattled crane.",
+            "badge": "Endemic to Ethiopia",
+            "img": "/uploads/mxliq1bjb2113d3b47f4.webp"
+        },
+        {
+            "name": "Menelik’s Bushbuck",
+            "desc": "An endemic antelope seen around the park headquarters, on the Gaysay grassland and on the hike down to Dinsho.",
+            "badge": "Dinsho · Gaysay",
+            "img": "/uploads/tq9bcgbedd915876e8.jpg"
+        },
+        {
+            "name": "Giant Forest Hog",
+            "desc": "Look for it in the Harenna forest, along with bush pig and forest hyrax.",
+            "badge": "Harenna Forest",
+            "img": "/uploads/tq9bmt06400ff25018.jpg"
+        },
+        {
+            "name": "Abyssinian Long-eared Owl",
+            "desc": "One of the endemic birds of the juniper woodland around the park headquarters, together with black-headed siskin, Abyssinian catbird and wood owl.",
+            "badge": "Dinsho · juniper woodland",
+            "img": "/uploads/tq9c6n47384d5fbc7a.jpg"
+        },
+        {
+            "name": "Klipspringer & Rock Hyrax",
+            "desc": "Look for the klipspringer and the rock hyrax, a small mammal that is, surprisingly, a distant relative of the elephant.",
+            "badge": "Rafu · Wassema",
+            "img": "/uploads/tq9cah2568e2115004.webp"
+        },
+        {
+            "name": "Spotted Hyena",
+            "desc": "Spotted hyenas live in the Web Valley and can be heard at night near the Adele forest campsite.",
+            "badge": "Adele · Web Valley",
+            "img": "/uploads/tq9c8ab90499bca47a.jpg"
+        },
+        {
+            "name": "Gelada Baboon",
+            "desc": "Gelada baboons roam the cliffs of the Simien Mountains.",
+            "badge": "Simien Mountains",
+            "img": "/uploads/tq9bka2da6eb16335a.webp"
+        },
+        {
+            "name": "Walia Ibex",
+            "desc": "One of the species found nowhere else on Earth, roaming the cliffs of the Simien Mountains.",
+            "badge": "Simien Mountains",
+            "img": "/uploads/tq9bo7d4334b55bb7b.webp"
+        }
+    ],
+    "culture": [
+        {
+            "icon": "☕",
+            "title": "Buna Ceremony",
+            "body": "The buna ceremony still runs from the moment green cherries are picked to the slow roasting over a charcoal brazier. In Ethiopia, coffee is a ritual, a ceremony, a way of life."
+        },
+        {
+            "icon": "🌳",
+            "title": "Gadaa System",
+            "body": "The Oromo’s own democratic constitution: leadership passes peacefully from generation to generation, law is public and made by the people, and no one stands above the law."
+        },
+        {
+            "icon": "🥁",
+            "title": "Dibbee Drums",
+            "body": "Follow the sound of the dibbee drum and you will find the culture alive. Dances are performed with the krar, begena and kebero drums."
+        },
+        {
+            "icon": "🏞️",
+            "title": "Madda Walabu",
+            "body": "“The home of freedom”, where the Gadaa governance was revived in the 14th century under the shade of the sacred Odaa sycamore tree."
+        },
+        {
+            "icon": "🙏",
+            "title": "Irreecha",
+            "body": "The Irreecha thanksgiving at Irreecha Hora marks the Oromo year, alongside harvest festivals and Timkat processions."
+        },
+        {
+            "icon": "🧵",
+            "title": "Buluko & Honey Wine",
+            "body": "Colorful woven buluko cloth dyed in Oromo motifs, and dabbare honey wine shared from a woven grass vessel."
+        }
+    ],
+    "features": [
+        {
+            "title": "Multilingual Guides",
+            "sub": "Professional team led by Aliyi Abduku"
+        },
+        {
+            "title": "Bale and All of Ethiopia",
+            "sub": "Our reach extends across the country"
+        },
+        {
+            "title": "Custom Itineraries",
+            "sub": "Multi-day treks from 2 to 14 days"
+        },
+        {
+            "title": "Routes for Your Fitness",
+            "sub": "Moderate conditioning is enough"
+        }
+    ],
+    "aboutFeats": [
+        {
+            "title": "Born Here",
+            "sub": "Based in Dinsho, where the park headquarters is"
+        },
+        {
+            "title": "UNESCO Park",
+            "sub": "World Heritage Site since 2023"
+        },
+        {
+            "title": "Local Tourism",
+            "sub": "Promoting local tourism in Bale"
+        },
+        {
+            "title": "Wild Coffee",
+            "sub": "Africa’s largest wild coffee forest"
+        }
+    ],
+    "theme": {
+        "accent": "#3F7D5A",
+        "gold": "#D8C27A",
+        "forest": "#2F5D46",
+        "deep": "#17302A"
+    },
+    "seasons": [
+        {
+            "label": "High season",
+            "note": "The high weeks raise the effective price per person",
+            "months": [
+                12,
+                1,
+                2
+            ]
+        },
+        {
+            "label": "Harenna wild coffee harvest",
+            "note": "From November to January",
+            "months": [
+                11,
+                12,
+                1
+            ]
+        }
+    ],
+    "faq": [
+        {
+            "q": "Do you only guide in Bale?",
+            "a": "We are based in Bale, but our reach extends across Ethiopia, ready to guide you wherever your curiosity leads."
+        },
+        {
+            "q": "How long can the treks be?",
+            "a": "Multi-day treks can be organized throughout the park and span anywhere from 2 to 14 days, with overnight stays at designated campsites. Horseback riding experiences are also available within the national park boundaries."
+        },
+        {
+            "q": "How fit do I need to be?",
+            "a": "Routes and trek durations can be customized to match your fitness capabilities. Overall, hiking through the Bale Mountains remains fairly accessible for those with moderate physical conditioning."
+        },
+        {
+            "q": "Where do we camp?",
+            "a": "Campsites are 17 to 22 kilometers apart, at elevations between 3,000 and 4,100 meters above sea level, so it takes less than a single day’s walk to journey from one site to the next. They offer basic amenities and breathtaking scenery."
+        },
+        {
+            "q": "Can I rent camping equipment?",
+            "a": "At Dinsho you can rent tents, sleeping bags and mattresses at the park entrance, or have them arranged by our guides, who can also organize personalized itineraries. For the best quality and peace of mind, we recommend booking these arrangements directly through us."
+        },
+        {
+            "q": "When is the busy season?",
+            "a": "The high weeks are December to February. The Harenna wild coffee harvest runs from November to January."
+        },
+        {
+            "q": "Why do package prices change?",
+            "a": "Prices are benchmarks that move with exchange rates, fuel and transport costs, park and government fee revisions, season and group size, and the cost of the domestic Addis–Goba flight, which is excluded from nearly every listing."
+        },
+        {
+            "q": "How should I behave at shrines?",
+            "a": "Shrines such as Dire Sheik Hussein are active places of worship. Dress modestly, remove shoes where asked, keep voices low, and ask permission before photographing worshippers."
+        }
+    ],
+    "marquee": [
+        "Ethiopian Wolf",
+        "Sanetti Plateau",
+        "Harenna Forest",
+        "Tulu Dimtu 4,377 m",
+        "Wild Coffee",
+        "Mountain Nyala",
+        "Oromo Culture",
+        "Simien Mountains",
+        "Lalibela",
+        "Danakil Depression",
+        "Harar",
+        "Omo Valley",
+        "UNESCO World Heritage"
+    ],
+    "elevation": [
+        {
+            "name": "Dinsho",
+            "alt": 3100,
+            "note": "Park headquarters and the start of the trek",
+            "x": 350,
+            "y": 96,
+            "km": 0
+        },
+        {
+            "name": "Adele",
+            "alt": 3300,
+            "note": "Heath forest campsite",
+            "x": 322,
+            "y": 148,
+            "km": 16
+        },
+        {
+            "name": "Sodota",
+            "alt": 3520,
+            "note": "First Ethiopian wolf sightings",
+            "x": 268,
+            "y": 226,
+            "km": 18
+        },
+        {
+            "name": "Keyrensa",
+            "alt": 3900,
+            "note": "Raptors and rock hyrax",
+            "x": 284,
+            "y": 282,
+            "km": 20
+        },
+        {
+            "name": "Rafu",
+            "alt": 4050,
+            "note": "Volcanic pillars and a high camp",
+            "x": 318,
+            "y": 300,
+            "km": 20
+        },
+        {
+            "name": "Garba Guracha",
+            "alt": 4100,
+            "note": "The black lake on the Sanetti Plateau",
+            "x": 378,
+            "y": 296,
+            "km": 22
+        },
+        {
+            "name": "Tulu Dimtu",
+            "alt": 4377,
+            "note": "Ethiopia’s second-highest peak",
+            "x": 340,
+            "y": 326,
+            "km": 17
+        }
+    ],
+    "creds": [
+        {
+            "num": "10+",
+            "label": "Years Guiding"
+        },
+        {
+            "num": "Born",
+            "label": "In Dinsho"
+        },
+        {
+            "num": "200+",
+            "label": "Bale Bird Species"
+        },
+        {
+            "num": "Team",
+            "label": "Multilingual Guides"
+        }
+    ],
+    "species": [
+        "Ethiopian wolf",
+        "Mountain nyala",
+        "Menelik’s bushbuck",
+        "Bale monkey",
+        "Giant mole-rat",
+        "Colobus monkey",
+        "Giant forest hog",
+        "Abyssinian long-eared owl",
+        "Giant lobelia",
+        "Klipspringer",
+        "Rock hyrax",
+        "Lammergeier",
+        "Gelada baboon",
+        "Walia ibex"
+    ],
+    "itineraries": {
+        "10 days": {
+            "title": "10-Day Grand Bale Traverse",
+            "intro": "The complete Bale experience, from juniper woodland to the Afro-alpine plateau and on to the montane forest. Ten days of trekking across the whole park.",
+            "days": [
+                [
+                    "Arrive in Addis Ababa",
+                    "Arrive at Bole International Airport and transfer to your hotel or guest house for the night, with time for city activities. Book your bus or flight early for the next day.",
+                    "Overnight in Addis Ababa",
+                    "1"
+                ],
+                [
+                    "Addis Ababa → Dinsho (Park HQ)",
+                    "Travel to Bale Mountains National Park by plane or bus. By road it is a journey of about 400 km through the Rift Valley and Shashemene to Dinsho, where the park headquarters is based. After welcome tea, take a gentle walk around the headquarters and Dinsho: warthog, Menelik’s bushbuck and mountain nyala are almost certain, along with many birds.",
+                    "About 400 km · Overnight at HQ campsite",
+                    "2"
+                ],
+                [
+                    "Dinsho → Adele Campsite",
+                    "Start hiking from Dinsho and cross the Gaysay grassland, where you may see mountain nyala, Menelik’s bushbuck, olive baboon, bohor reedbuck and serval cat, along with birds such as the endemic Abyssinian longclaw. Continue through the park’s woodland up to the campsite.",
+                    "16 km · Overnight at 3,300 m",
+                    "3"
+                ],
+                [
+                    "Adele → Sodota",
+                    "After breakfast, head for Sodota across the heathland part of the national park, with a chance to see the rare Ethiopian wolf, the endemic giant mole-rat and many birds.",
+                    "18 km · Overnight at 3,520 m",
+                    "4"
+                ],
+                [
+                    "Sodota → Keyrensa",
+                    "Continue through majestic landscape to Keyrensa. Again there is a very good chance of birds, particularly raptors, as well as Ethiopian wolf and rock hyrax, a small mammal that is, surprisingly, a distant relative of the elephant.",
+                    "20 km · Overnight at 3,900 m",
+                    "5"
+                ],
+                [
+                    "Keyrensa → Rafu",
+                    "A steep climb up to Rafu campsite, past volcanic rock pillars and with spectacular panoramic views. Expect rock hyrax, birds of prey, klipspringer and Ethiopian wolf.",
+                    "20 km · Overnight at 4,050 m",
+                    "6"
+                ],
+                [
+                    "Rafu → Garba Guracha",
+                    "A long walk across the Sanetti Plateau, the largest Afro-alpine area on the African continent, all above 4,000 m. You may see Ethiopian wolf, raptors, Ethiopian highland hare and rodents. At camp, walk around Garba Guracha, “Black Lake”, the biggest lake on the plateau and a haven for birds.",
+                    "22 km · Overnight at 4,100 m",
+                    "7"
+                ],
+                [
+                    "Garba Guracha → Tulu Dimtu → Sanetti",
+                    "About five to six hours exploring the Sanetti Plateau, usually the best place to see the Ethiopian wolf, as well as rodents, raptors and Ethiopian highland hare. Climb Tulu Dimtu, Ethiopia’s second-highest peak at 4,377 m, for spectacular views. Birdlife includes red-winged starling, mountain buzzard, spot-breasted plover and black-headed siskin, and everlasting flowers cover the plateau.",
+                    "17 km · Overnight at 4,120 m",
+                    "8"
+                ],
+                [
+                    "Sanetti Plateau → Harenna Forest",
+                    "After breakfast, meet the vehicle and drive down to the southern part of the park and the Harenna forest, one of Ethiopia’s largest natural forests. Explore on foot and look for the endemic Bale monkey, colobus monkey, giant forest hog, bush pig, forest hyrax and many forest birds. Drive back over the Sanetti Plateau to Goba for a hotel or guest house, or continue to Robe for a better choice of hotels if you want some city life.",
+                    "35 km · Overnight in Goba or Robe",
+                    "9"
+                ],
+                [
+                    "Goba → Robe Airport or bus station",
+                    "After breakfast in Goba, transfer to Robe airport or the bus station on time for your onward journey.",
+                    "Transfer",
+                    "10"
+                ]
+            ]
+        },
+        "6 days": {
+            "title": "6-Day Deep Bale Trek",
+            "intro": "Dinsho to Sanetti on foot, with the Harenna forest at the end. The park’s three worlds in six days.",
+            "days": [
+                [
+                    "Arrival in the Bale Mountains",
+                    "Arrive at Robe airport, be met by our team and drive to Dinsho, where the national park headquarters stands. If you came by bus from Addis Ababa, we stop at the park gate. Then walk around the headquarters, where you may see mountain nyala, Menelik’s bushbuck, warthog, reedbuck, grey duiker and endemic birds such as black-headed siskin, wattled ibis, Abyssinian catbird, wood owl, Abyssinian long-eared owl and Abyssinian slaty flycatcher.",
+                    "Overnight at HQ campsite, 3,100 m",
+                    "1"
+                ],
+                [
+                    "Dinsho → Sodota",
+                    "Trek from Dinsho through the scenery of the Web Valley to the Fincha Habera waterfall, where the Web and Walla rivers meet. Here is your first chance to see the Ethiopian wolf, raptors, rodents, rock hyrax and endemic birds such as blue-winged goose and black-headed siskin. You arrive at camp with a real sense of the wilderness.",
+                    "20 km · Overnight at 3,520 m",
+                    "2"
+                ],
+                [
+                    "Sodota → Wassema",
+                    "Trek to Wassema through a beautiful landscape with wide views, passing the Marraro valley, where lammergeier and Verreaux’s eagles nest. Look for Ethiopian wolf, rock hyrax and many birds along the way.",
+                    "18 km · Overnight at 3,950 m",
+                    "3"
+                ],
+                [
+                    "Wassema → Sanetti",
+                    "A full day across the largest Afro-alpine area in Africa, with Ethiopian wolf, Ethiopian highland hare, rodents and birds of prey, and wild Afro-alpine moorland and lakes on the plateau.",
+                    "18 km · Overnight at about 4,120 m",
+                    "4"
+                ],
+                [
+                    "Drive to Harenna Forest",
+                    "After breakfast, meet the vehicle at camp and drive toward the Harenna forest. On the way look for the Ethiopian wolf, Abyssinian hare and waterbirds such as blue-winged goose, ruddy shelduck and wattled crane. Then take a walk in the bamboo forest to look for the endemic Bale monkey, forest hog, bush pig, colobus monkey and many forest birds, and return to Goba the same day.",
+                    "65 km drive · Overnight in Goba hotel",
+                    "5"
+                ],
+                [
+                    "Goba → Airport or bus station",
+                    "Transfer from your Goba hotel to the airport or bus station for your flight or bus back to Addis Ababa.",
+                    "Transfer",
+                    "6"
+                ]
+            ]
+        },
+        "5 days": {
+            "title": "5-Day Plateau Trek",
+            "intro": "Dinsho to Sanetti in five days, the quickest complete crossing. Best for fit trekkers on a tighter schedule.",
+            "days": [
+                [
+                    "Arrival at Bale Mountains National Park",
+                    "Arrive at the park headquarters in time for a leisurely late-morning or afternoon walk of two to three hours. Look for mountain nyala, Menelik’s bushbuck, bohor reedbuck, grey duiker, warthog and colobus monkey, plus endemic birds such as Rouget’s rail, black-headed siskin, Abyssinian long-eared owl, wood owl, Abyssinian catbird, Abyssinian ground thrush and Abyssinian slaty flycatcher.",
+                    "Overnight at HQ campsite, 3,100 m",
+                    "1"
+                ],
+                [
+                    "Park HQ → Sodota",
+                    "Trek from Dinsho through the Web Valley to the Habera waterfall, where the Web and Walla rivers meet. This is where you have the first chance to see Ethiopian wolf, raptors, rock hyrax and many rodent species. After a refreshing stop at the waterfall, continue to Sodota campsite.",
+                    "20 km · Overnight at 3,520 m",
+                    "2"
+                ],
+                [
+                    "Sodota → Wassema",
+                    "Trek to Wassema through a beautiful landscape, passing the Marraro valley, where lammergeier and Verreaux’s eagles keep nests. Chances of Ethiopian wolf and rock hyrax, plus many birds. The Wassema valley is surrounded by the Wassema mountains.",
+                    "20 km · Overnight at 3,950 m",
+                    "3"
+                ],
+                [
+                    "Wassema → Sanetti",
+                    "A full day on the largest Afro-alpine plateau, exploring on foot: lichen-clad rocks, a sign of pure air, soaring birds of prey, and rock pinnacles etched out of the lava by millions of years of ice and wind. The plateau is dotted with giant lobelia, lakes and streams, and is a wintering and passage site for rare and regional endemic birds.",
+                    "20 km · Overnight at 4,120 m",
+                    "4"
+                ],
+                [
+                    "Transfer to Robe / Goba airport",
+                    "After breakfast at camp, drive from Sanetti campsite to Robe or Goba airport for your flight.",
+                    "Transfer",
+                    "5"
+                ]
+            ]
+        },
+        "4 days": {
+            "title": "4-Day Bale Trek",
+            "intro": "Dinsho, Sodota and Adele: wolves, nyala and heath forest in four days.",
+            "days": [
+                [
+                    "Arrival at Bale Mountains National Park",
+                    "Arrive at the park headquarters in time for a leisurely walk of two to three hours. Look for mountain nyala, Menelik’s bushbuck, bohor reedbuck, grey duiker, warthog and colobus monkey, and birds including Abyssinian long-eared owl, Abyssinian catbird, Abyssinian slaty flycatcher, black-headed siskin and Abyssinian ground thrush.",
+                    "Overnight at HQ campsite, 3,100 m",
+                    "1"
+                ],
+                [
+                    "Dinsho → Sodota",
+                    "Hike through a village and its landscape, then enter the national park. There is a chance to see the Ethiopian wolf, rock hyrax, rodent species and many birds of prey. Stop at the Habera waterfall for a view or a meal before continuing to Sodota.",
+                    "20 km · Overnight at 3,520 m",
+                    "2"
+                ],
+                [
+                    "Habera → Adele",
+                    "After breakfast, head to Adele. In the Web Valley you may see Ethiopian wolf, serval cat, giant mole-rat and many birds, then cross the heath forest, where mountain nyala, bohor reedbuck, Menelik’s bushbuck and grey duiker graze. At night there is a chance of hearing spotted hyena.",
+                    "17 km · Overnight at 3,300 m",
+                    "3"
+                ],
+                [
+                    "Adele → Dinsho",
+                    "After breakfast at Adele, hike down to Dinsho through hagenia and juniper woodland. You may see colobus monkey, olive baboon, Menelik’s bushbuck, mountain nyala, bohor reedbuck, warthog and many birds. Meet the vehicle to transfer to the airport for your flight.",
+                    "12 km · Transfer",
+                    "4"
+                ]
+            ]
+        },
+        "3 days": {
+            "title": "2-Day, 3-Night Bale Trek",
+            "intro": "A short trek with a night in the heath forest. A good first taste of Bale for travellers short of time.",
+            "days": [
+                [
+                    "Arrival → Dinsho → Sodota / Habera",
+                    "After arriving at Robe airport, drive about 30 km to the Dinsho national park headquarters and start hiking through a village and its landscape. Enter the national park for a chance to see the rare Ethiopian wolf, rock hyrax, rodent species and many birds of prey. Stop by the Habera waterfall, then continue to Sodota campsite, or stay at Habera campsite.",
+                    "20 km to Sodota (14 km to Habera) · Overnight at 3,520 m (Habera 3,480 m)",
+                    "1"
+                ],
+                [
+                    "Sodota / Habera → Adele",
+                    "After breakfast, head to Adele through the Web Valley, with chances to see Ethiopian wolf, serval cat, the endemic giant mole-rat and other endemic birds. Cross the heath forest, where mountain nyala, Menelik’s bushbuck, bohor reedbuck and grey duiker graze. At night, spotted hyena can be heard near Adele.",
+                    "17 km from Sodota (14 km from Habera) · Overnight at 3,300 m",
+                    "2"
+                ],
+                [
+                    "Adele → Dinsho",
+                    "After breakfast, hike down to Dinsho in about two hours through hagenia and juniper woodland. You may see colobus monkey, olive baboon, Menelik’s bushbuck, mountain nyala, bohor reedbuck, warthog and many birds. Meet the vehicle for the transfer to the airport.",
+                    "12 km · Transfer",
+                    "3"
+                ]
+            ]
+        }
+    },
+    "gallery": [
+        {
+            "url": "/uploads/photo-052.webp",
+            "cap": "Sunrise above the clouds"
+        },
+        {
+            "url": "/uploads/photo-066.webp",
+            "cap": "Giant lobelia on the plateau"
+        },
+        {
+            "url": "/uploads/photo-025.webp",
+            "cap": "Red hot pokers in bloom"
+        },
+        {
+            "url": "/uploads/photo-065.webp",
+            "cap": "Afro-alpine ridgelines"
+        },
+        {
+            "url": "/uploads/photo-057.webp",
+            "cap": "Cloud sea at sunset"
+        },
+        {
+            "url": "/uploads/photo-027.webp",
+            "cap": "Wildflowers on the highland meadow"
+        },
+        {
+            "url": "/uploads/photo-048.webp",
+            "cap": "Valley view"
+        },
+        {
+            "url": "/uploads/photo-082.webp",
+            "cap": "Waterfall"
+        },
+        {
+            "url": "/uploads/photo-061.webp",
+            "cap": "Lobelia and yellow flowers"
+        },
+        {
+            "url": "/uploads/photo-003.webp",
+            "cap": "Rock formations"
+        },
+        {
+            "url": "/uploads/photo-031.webp",
+            "cap": "River gorge"
+        },
+        {
+            "url": "/uploads/photo-062.webp",
+            "cap": "Lake viewpoint"
+        },
+        {
+            "url": "/uploads/photo-034.webp",
+            "cap": "Peak above a highland lake"
+        },
+        {
+            "url": "/uploads/photo-067.webp",
+            "cap": "Mountain peaks"
+        },
+        {
+            "url": "/uploads/photo-070.webp",
+            "cap": "Lobelia on the open plateau"
+        },
+        {
+            "url": "/uploads/photo-093.webp",
+            "cap": "Cloud bank over the valley"
+        },
+        {
+            "url": "/uploads/photo-081.webp",
+            "cap": "Snow on the plateau"
+        },
+        {
+            "url": "/uploads/photo-044.webp",
+            "cap": "Open highland meadow"
+        },
+        {
+            "url": "/uploads/photo-046.webp",
+            "cap": "Highland trees"
+        },
+        {
+            "url": "/uploads/photo-106.webp",
+            "cap": "Cloud inversion"
+        },
+        {
+            "url": "/uploads/photo-022.webp",
+            "cap": "Camp below the cliffs"
+        },
+        {
+            "url": "/uploads/photo-010.webp",
+            "cap": "Camp among the trees"
+        },
+        {
+            "url": "/uploads/photo-016.webp",
+            "cap": "Horses grazing near camp"
+        },
+        {
+            "url": "/uploads/photo-029.webp",
+            "cap": "Pack horses on the trail"
+        },
+        {
+            "url": "/uploads/photo-014.webp",
+            "cap": "Guides, guests and horses"
+        },
+        {
+            "url": "/uploads/photo-063.webp",
+            "cap": "The trekking team on the plateau"
+        },
+        {
+            "url": "/uploads/photo-077.webp",
+            "cap": "Camp day on the hillside"
+        },
+        {
+            "url": "/uploads/photo-017.webp",
+            "cap": "Dinner at dusk"
+        },
+        {
+            "url": "/uploads/photo-101.webp",
+            "cap": "Lunch by the lake"
+        },
+        {
+            "url": "/uploads/photo-103.webp",
+            "cap": "Lakeside break"
+        },
+        {
+            "url": "/uploads/photo-064.webp",
+            "cap": "Evening by the fire"
+        },
+        {
+            "url": "/uploads/photo-076.webp",
+            "cap": "Cooking on the fire"
+        },
+        {
+            "url": "/uploads/photo-089.webp",
+            "cap": "A shared meal"
+        },
+        {
+            "url": "/uploads/photo-086.webp",
+            "cap": "Guests and guide on the trail"
+        },
+        {
+            "url": "/uploads/photo-051.webp",
+            "cap": "Friends at the viewpoint"
+        },
+        {
+            "url": "/uploads/photo-008.webp",
+            "cap": "Hiking among giant lobelia"
+        },
+        {
+            "url": "/uploads/photo-098.webp",
+            "cap": "Resting with a view"
+        },
+        {
+            "url": "/uploads/photo-097.webp",
+            "cap": "On the trail"
+        },
+        {
+            "url": "/uploads/photo-079.webp",
+            "cap": "Group crossing the meadow"
+        }
+    ]
+}
