@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /install/
+Disallow: /private/
+
+Sitemap: http://localhost/sitemap.xml
